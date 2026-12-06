@@ -1,0 +1,12 @@
+# Example 2: loop and branch
+LI R1, 3
+LI R2, 0
+
+loop:
+ADD R2, R2, R1
+LI R3, 1
+SUB R1, R1, R3
+BNEZ R1, loop
+
+OUT R2
+HALT

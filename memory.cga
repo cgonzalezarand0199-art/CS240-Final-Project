@@ -1,0 +1,7 @@
+# Example 3: store and load
+LI R1, 42
+LI R2, 10
+ST R1, 0(R2)
+LD R3, 0(R2)
+OUT R3
+HALT

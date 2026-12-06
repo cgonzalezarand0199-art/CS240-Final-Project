@@ -1,0 +1,6 @@
+# Example 1: arithmetic
+LI R1, 7
+LI R2, 5
+ADD R3, R1, R2
+OUT R3
+HALT
